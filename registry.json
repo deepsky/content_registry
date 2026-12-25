@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Listen & Learn delivered content registry",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2026-12-25T12:48:38.965Z",
+  "updated_at": "2026-12-25T12:54:39.189Z",
   "articles": [
     {
       "canonical_url": "https://learningenglish.voanews.com/a/a-century-later-statue-of-liberty-still-attracts-millions/7979834.html",
@@ -130,6 +130,23 @@
     {
       "canonical_url": "https://learningenglish.voanews.com/a/goal-do-you-have-one-for-2024-/7415475.html",
       "source_article_id": "7415475",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/watching-the-grass-grow-is-not-fun/8003108.html",
+      "source_article_id": "8003108",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/tsunami.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/science-news/2026/12/02/signs-of-earths-oxygen-history-in-proteins/",
       "full_text_sent": true
     }
   ]
