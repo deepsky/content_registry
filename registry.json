@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Listen & Learn delivered content registry",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2026-12-25T12:44:44.086Z",
+  "updated_at": "2026-12-25T12:48:38.965Z",
   "articles": [
     {
       "canonical_url": "https://learningenglish.voanews.com/a/a-century-later-statue-of-liberty-still-attracts-millions/7979834.html",
@@ -110,6 +110,26 @@
     },
     {
       "canonical_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/skyscrapers-made-in-america-/7988815.html",
+      "source_article_id": "7988815",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/the-importance-of-being-dialed-in-/7979814.html",
+      "source_article_id": "7979814",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/the-story-of-jack-frost-/7932530.html",
+      "source_article_id": "7932530",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/goal-do-you-have-one-for-2024-/7415475.html",
+      "source_article_id": "7415475",
       "full_text_sent": true
     }
   ]
