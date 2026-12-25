@@ -2,6 +2,115 @@
   "schema_version": "1.0",
   "description": "Listen & Learn delivered content registry",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": null,
-  "articles": []
+  "updated_at": "2026-12-25T12:44:44.086Z",
+  "articles": [
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/a-century-later-statue-of-liberty-still-attracts-millions/7979834.html",
+      "source_article_id": "7979834",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/ai-operated-robots-write-letters-for-humans-/7545989.html",
+      "source_article_id": "7545989",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/american-inventions-the-television-/7966519.html",
+      "source_article_id": "7966519",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/american-inventors-rocket-scientist-robert-goddard/7979682.html",
+      "source_article_id": "7979682",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/australia-puts-water-quality-sensors-in-great-barrier-reef/7275308.html",
+      "source_article_id": "7275308",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/australian-rangers-find-evidence-of-rare-bird/4082821.html",
+      "source_article_id": "4082821",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/australians-claim-to-create-most-complete-map-of-universe-s-history/7318290.html",
+      "source_article_id": "7318290",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/cookbooks-show-american-culture/7436473.html",
+      "source_article_id": "7436473",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/highly-prized-fish-makes-a-return/4567467.html",
+      "source_article_id": "4567467",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/lincoln-s-cottage-a-country-house-for-the-president-/7990415.html",
+      "source_article_id": "7990415",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/pearl-s-buck-the-first-american-woman-to-win-a-nobel-prize-in-literature-/7980858.html",
+      "source_article_id": "7980858",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/philadelphia-a-city-famous-for-its-history-/7983180.html",
+      "source_article_id": "7983180",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/political-cartoons-exploring-serious-subjects-in-fun-way/4697733.html",
+      "source_article_id": "4697733",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/researchers-in-australia-develop-a-water-harvester-/7622698.html",
+      "source_article_id": "7622698",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/what-will-office-of-the-future-be-like-/7274676.html",
+      "source_article_id": "7274676",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/wilbur-and-orville-wright-the-first-airplane/7998765.html",
+      "source_article_id": "7998765",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/coral.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/tides.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/parker-solar-probe/2026/12/09/nasas-parker-solar-probe-marks-30th-solar-encounter",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/science-news/2026/12/08/nasa-helps-study-fire-risk-to-africas-largest-rainforest",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.nps.gov/grsm/learn/news/celebrate-appalachian-holiday-traditions-at-great-smoky-mountains-national-park.htm",
+      "full_text_sent": true
+    }
+  ]
 }
