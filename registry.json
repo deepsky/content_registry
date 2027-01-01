@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Listen & Learn delivered content registry",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2027-01-01T11:15:16.597Z",
+  "updated_at": "2027-01-01T11:29:49.023Z",
   "articles": [
     {
       "canonical_url": "https://learningenglish.voanews.com/a/a-century-later-statue-of-liberty-still-attracts-millions/7979834.html",
@@ -164,6 +164,47 @@
     },
     {
       "canonical_url": "https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/sometimes-we-spread-ourself-too-thin-/7940837.html",
+      "source_article_id": "7940837",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0296/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0324/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0243/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.nps.gov/deva/learn/news/2026-flooding.htm",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.nps.gov/romo/learn/news/winter-pile-burning-operations-planned-in-rocky-mountain-national-park-when-conditions-permit.htm",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/kelp.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/wetland.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/current.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/seaweed.html",
       "full_text_sent": true
     }
   ]
