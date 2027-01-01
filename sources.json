@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "reviewed_on": "2027-01-01",
+  "notes": "Discovery only. Verify each item's terms, author, attribution and access rules. CEFR ranges are estimates. Exclude third-party material. For CC BY, credit creator, source and license and identify changes. No personal data.",
+  "sources": [
+    {
+      "name": "VOA Learning English",
+      "cefr": "A2-B2",
+      "mode": "archive",
+      "url": "https://learningenglish.voanews.com/z/952",
+      "policy": "https://learningenglish.voanews.com/p/6861.html",
+      "check": "VOA originals with credit only. Exclude wire adaptations.",
+      "additional_url": "https://learningenglish.voanews.com/rssfeeds"
+    },
+    {
+      "name": "NASA Science",
+      "cefr": "B2-C1",
+      "mode": "news",
+      "url": "https://science.nasa.gov/blogs/",
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "check": "Verify agency text and exclude contractor and partner rights."
+    },
+    {
+      "name": "NOAA Ocean Facts",
+      "cefr": "B1-C1",
+      "mode": "archive",
+      "url": "https://oceanservice.noaa.gov/facts/",
+      "policy": "https://oceanservice.noaa.gov/about/faq.html",
+      "check": "NOAA originals. Separate updates from publication dates."
+    },
+    {
+      "name": "National Park Service",
+      "cefr": "B1-C1",
+      "mode": "news",
+      "url": "https://www.nps.gov/aboutus/news/index.htm",
+      "policy": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "check": "Official federal releases only."
+    },
+    {
+      "name": "USGS",
+      "cefr": "B2-C1",
+      "mode": "news",
+      "url": "https://www.usgs.gov/news",
+      "policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "check": "Check federal authorship and credit USGS."
+    },
+    {
+      "name": "GOV.UK",
+      "cefr": "B1-C1",
+      "mode": "news",
+      "url": "https://www.gov.uk/search/news-and-communications",
+      "policy": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "check": "Check OGL coverage, exclusions and attribution. Use Search and Content APIs.",
+      "additional_url": "https://content-api.publishing.service.gov.uk/get-started.html"
+    },
+    {
+      "name": "BC Reads",
+      "cefr": "A2-B2",
+      "mode": "archive",
+      "url": "https://opentextbc.ca/abealfreader3/",
+      "policy": "https://opentextbc.ca/abealfreader3/",
+      "check": "Check chapter CC BY and exceptions. Adult literacy EPUB or HTML.",
+      "additional_url": "https://opentextbc.ca/abealfreader5/"
+    },
+    {
+      "name": "Storybooks Canada",
+      "cefr": "A2-B1",
+      "mode": "archive",
+      "url": "https://www.storybookscanada.globalstorybooks.net/downloads/",
+      "policy": "https://www.storybookscanada.globalstorybooks.net/downloads/",
+      "check": "Use CC BY English stories only, exclude NC. Check audio separately."
+    },
+    {
+      "name": "Frontiers for Young Minds",
+      "cefr": "B1-B2",
+      "mode": "archive",
+      "url": "https://kids.frontiersin.org/",
+      "policy": "https://www.frontiersin.org/legal/terms-and-conditions",
+      "check": "Require article CC BY. Respect mining and access conditions."
+    },
+    {
+      "name": "Wikinews",
+      "cefr": "B1-C1",
+      "mode": "archive",
+      "url": "https://en.wikinews.org/wiki/Main_Page",
+      "policy": "https://en.wikinews.org/wiki/Wikinews:Copyright",
+      "check": "Read-only. Confirm per-date attribution license and page credits."
+    },
+    {
+      "name": "PubMed Central",
+      "cefr": "C1",
+      "mode": "archive",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/textmining/",
+      "policy": "https://pmc.ncbi.nlm.nih.gov/tools/textmining/",
+      "check": "Use approved automated channels only. Select accessible complete CC BY or CC0 texts."
+    },
+    {
+      "name": "Our World in Data",
+      "cefr": "B2-C1",
+      "mode": "review",
+      "url": "https://ourworldindata.org/",
+      "policy": "https://ourworldindata.org/faqs",
+      "check": "Material edits require publisher review under guidelines."
+    },
+    {
+      "name": "Breaking News English",
+      "cefr": "A2-B2",
+      "mode": "review",
+      "url": "https://breakingnewsenglish.com/",
+      "policy": "https://breakingnewsenglish.com/copyright.html",
+      "check": "App permission required."
+    },
+    {
+      "name": "News in Levels",
+      "cefr": "A2-B2",
+      "mode": "review",
+      "url": "https://www.newsinlevels.com/",
+      "policy": "https://www.newsinlevels.com/conditions-of-use/",
+      "check": "Personal student use only."
+    },
+    {
+      "name": "OpenStax",
+      "cefr": "B2-C1",
+      "mode": "review",
+      "url": "https://openstax.org/",
+      "policy": "https://help.openstax.org/s/article/What-is-Creative-Commons",
+      "check": "Exclude noncommercial editions."
+    },
+    {
+      "name": "BBC Learning English",
+      "cefr": "A2-B2",
+      "mode": "review",
+      "url": "https://www.bbc.co.uk/learningenglish/news_english",
+      "policy": "https://www.bbc.co.uk/usingthebbc/terms/",
+      "check": "Reference only unless separately licensed."
+    }
+  ]
+}
