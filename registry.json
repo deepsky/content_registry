@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "description": "Listen & Learn delivered content registry",
   "created_at": "2026-12-25T00:00:00Z",
-  "updated_at": "2027-01-01T11:29:49.023Z",
+  "updated_at": "2027-01-02T08:02:37.646Z",
   "articles": [
     {
       "canonical_url": "https://learningenglish.voanews.com/a/a-century-later-statue-of-liberty-still-attracts-millions/7979834.html",
@@ -205,6 +205,47 @@
     },
     {
       "canonical_url": "https://oceanservice.noaa.gov/facts/seaweed.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://learningenglish.voanews.com/a/walk-before-you-can-run/7434600.html",
+      "source_article_id": "7434600",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/amoc.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/greenland-shark.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/longitude.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/barrier-islands.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://oceanservice.noaa.gov/facts/plankton.html",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0089/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0001/",
+      "full_text_sent": true
+    },
+    {
+      "canonical_url": "https://www.storybookscanada.globalstorybooks.net/stories/en/0027/",
       "full_text_sent": true
     }
   ]
